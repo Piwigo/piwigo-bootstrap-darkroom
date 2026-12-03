@@ -2,6 +2,20 @@
 <nav class="navbar navbar-contextual navbar-expand-lg {$theme_config->navbar_contextual_style} {$theme_config->navbar_contextual_bg} sticky-top mb-5">
     <div class="container{if $theme_config->fluid_width}-fluid{/if}">
         <div class="navbar-brand mr-auto"><a href="{$U_HOME}">{'Home'|@translate}</a>{$LEVEL_SEPARATOR}<a href>{'People'|@translate}</a></div>
+{if !empty($people_orders)}
+        <ul class="navbar-nav justify-content-end">
+            <li class="nav-item dropdown">
+                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" title="{'Sort order'|@translate}">
+                    <i class="fas fa-sort fa-fw" aria-hidden="true"></i><span class="d-lg-none ml-2">{'Sort order'|@translate}</span>
+                </a>
+                <div class="dropdown-menu dropdown-menu-right" role="menu">
+{foreach from=$people_orders item=people_order}
+                    <a class="dropdown-item{if $people_order.SELECTED} active{/if}" href="{$people_order.URL}" rel="nofollow">{$people_order.DISPLAY}</a>
+{/foreach}
+                </div>
+            </li>
+        </ul>
+{/if}
     </div>
 </nav>
 
