@@ -162,6 +162,16 @@
         </div>
       </div>
 {/if}
+{if isset($related_people)}
+      <div id="card-people" class="card mb-2">
+        <div class="card-body">
+          <h5 class="card-title">{'People'|@translate}</h5>
+            <div id="People" class="imageInfo">
+{include file='picture_info_people.tpl'}
+            </div>
+        </div>
+      </div>
+{/if}
     </div>
 
 {if isset($metadata) || (isset($comment_add) || !empty($COMMENT_COUNT))}

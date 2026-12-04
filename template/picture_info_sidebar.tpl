@@ -61,6 +61,14 @@
                 </dd>
             </div>
 {/if}
+{if isset($related_people)}
+            <div id="People" class="imageInfo">
+                <dt>{'People'|@translate}</dt>
+                <dd>
+{include file='picture_info_people.tpl'}
+                </dd>
+            </div>
+{/if}
 {if $display_info.categories and isset($related_categories)}
             <div id="Categories" class="imageInfo">
                 <dt>{'Albums'|@translate}</dt>

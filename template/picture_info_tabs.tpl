@@ -148,6 +148,16 @@
                     </td>
                   </tr>
 {/if}
+{if isset($related_people)}
+                  <tr>
+                    <th scope="row">{'People'|@translate}</th>
+                    <td>
+                      <div id="People" class="imageInfo">
+{include file='picture_info_people.tpl'}
+                      </div>
+                    </td>
+                  </tr>
+{/if}
 {if $display_info.categories and isset($related_categories)}
                   <tr>
                     <th scope="row">{'Albums'|@translate}</th>
