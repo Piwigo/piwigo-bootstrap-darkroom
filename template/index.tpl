@@ -20,6 +20,7 @@
   {* We want the badge before the related tags *}
 {if !isset($chronology.TITLE)}
                 <div class="nav-breadcrumb d-inline-flex">{$SELECTED_TAGS_TEMPLATE}</div>
+                <div class="nav-breadcrumb d-inline-flex">{$SELECTED_PEOPLE_TEMPLATE}</div>
 {/if}
             </div>
             <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#secondary-navbar" aria-controls="secondary-navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -207,6 +208,10 @@
 
 {if isset($COMBINABLE_TAGS)}
 {include file='include/related_tags.inc.tpl'}
+{/if}
+
+{if !empty($COMBINABLE_PEOPLE)}
+{include file='include/related_people.inc.tpl'}
 {/if}
 
 </div>
